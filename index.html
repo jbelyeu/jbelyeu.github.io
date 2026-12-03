@@ -3,319 +3,328 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Jon Belyeu - Computational Geneticist at Pacific Biosciences">
-    <title>Jon Belyeu</title>
-    
-    <!-- Stylesheets -->
-    <link href="./stylesheets/bootstrap.min.css" rel="stylesheet">
-    <link href="./stylesheets/styles.css" rel="stylesheet">
-    <link rel="icon" href="favicon.ico" />
-    
-    <!-- Scripts -->
-    <script src="https://code.jquery.com/jquery-3.6.4.min.js" integrity="sha256-oP6HI9z1XaZNBrJURtCoUT5SUnxFr8s3BzRl+cbzUq8=" crossorigin="anonymous"></script>
-    <script src="https://kit.fontawesome.com/92db5ad319.js" crossorigin="anonymous"></script>
-    <script src="js/parallax.min.js"></script>
-    <script src="js/respond.js"></script>
-    <script>
-      $(function(){
-        if (navigator.userAgent.match(/(iPod|iPhone|iPad|Android)/)) {
-          $('#ios-notice').removeClass('hidden');
-          $('.parallax-container').height( $(window).height() * 0.5 | 0 );
-        } else {
-          $(window).resize(function(){
-            var parallaxHeight = Math.max($(window).height() * 0.7, 200) | 0;
-            $('.parallax-container').height(parallaxHeight);
-          }).trigger('resize');
-        }
-      });
+    <title>Jon Belyeu | Staff Bioinformatics Scientist</title>
+    <meta name="description" content="Jon Belyeu is a Staff Bioinformatics Scientist at PacBio who builds software for structural variation and long-read genomics.">
+    <link rel="canonical" href="https://jonbelyeu.com/">
+    <link rel="icon" href="favicon.ico" sizes="48x48">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#533669">
+
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Jon Belyeu | Staff Bioinformatics Scientist">
+    <meta property="og:description" content="Software for structural variation and long-read genomics at PacBio.">
+    <meta property="og:url" content="https://jonbelyeu.com/">
+    <meta property="og:image" content="https://jonbelyeu.com/images/headshot.jpg">
+    <meta name="twitter:card" content="summary">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Jonathan Belyeu",
+      "alternateName": "Jon Belyeu",
+      "url": "https://jonbelyeu.com/",
+      "image": "https://jonbelyeu.com/images/headshot.jpg",
+      "jobTitle": "Staff Bioinformatics Scientist",
+      "worksFor": { "@type": "Organization", "name": "PacBio" },
+      "alumniOf": [
+        { "@type": "CollegeOrUniversity", "name": "University of Utah" },
+        { "@type": "CollegeOrUniversity", "name": "Brigham Young University" }
+      ],
+      "sameAs": [
+        "https://scholar.google.com/citations?user=ZcTWlNgAAAAJ",
+        "https://orcid.org/0000-0001-5470-8299",
+        "https://github.com/jbelyeu",
+        "https://www.linkedin.com/in/jon-belyeu/",
+        "https://bsky.app/profile/jonbelyeu.bsky.social",
+        "https://www.instagram.com/jonbelyeu/"
+      ]
+    }
     </script>
-    <script src="./js/parallax.min.js"></script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="stylesheets/styles.css">
   </head>
   <body>
-    <div class="parallax-container hero-section" data-parallax="scroll" data-position="top" data-image-src="./images/dna.jpg">
-      <div class="hero-content">
-        <div class="container"2
-          <div class="row justify-content-center">
-            <div class="col-md-8 text-center">
-              <h1>Jon Belyeu <span class="title">Computational Geneticist</span></h1>
-              <div class="social-links">
-                <a href="https://bsky.app/profile/jonbelyeu.bsky.social" class="social-link" target="_blank" rel="noopener">
-                  <img src="images/bluesky.png" alt="Bluesky" class="social-icon">
-                </a>
-                <a href="https://twitter.com/jon_belyeu" class="social-link" target="_blank" rel="noopener">
-                  <i class="fab fa-twitter" style="color:cornflowerblue"></i>
-                </a>
-                <a href="https://www.instagram.com/jonbelyeu/" class="social-link" target="_blank" rel="noopener">
-                  <i class="fab fa-instagram" style="color:#c13584"></i>
-                </a>
-                <a href="https://linkedin.com/in/jon-belyeu" class="social-link" target="_blank" rel="noopener">
-                  <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/jbelyeu" class="social-link" target="_blank" rel="noopener">
-                  <i class="fab fa-github"></i>
-                </a>
-              </div>
-            </div>
-            <div class="col-md-4">
-              <div class="hero-image">
-                <img src="images/headshot.jpg" alt="Jon Belyeu" class="profile-image">
-                <a href="javascript:void(0)" onclick="openPdfModal('curriculum-vitae.pdf')" class="cv-link">
-                  Curriculum Vitae
-                </a>
-              </div>
-            </div>
-          </div>
+    <header class="hero backdrop" style="background-image: url('images/dna.jpg')">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Jon Belyeu</h1>
+          <p class="hero-title">Staff Bioinformatics Scientist at PacBio</p>
+          <p class="hero-tagline">Structural variation and long-read genomics</p>
+          <ul class="social-links">
+            <li><a href="https://scholar.google.com/citations?user=ZcTWlNgAAAAJ" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a></li>
+            <li><a href="https://orcid.org/0000-0001-5470-8299" aria-label="ORCID" title="ORCID" target="_blank" rel="noopener"><i class="fa-brands fa-orcid" aria-hidden="true"></i></a></li>
+            <li><a href="https://github.com/jbelyeu" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.linkedin.com/in/jon-belyeu/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="https://bsky.app/profile/jonbelyeu.bsky.social" aria-label="Bluesky" title="Bluesky" target="_blank" rel="noopener"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a></li>
+            <li><a href="https://www.instagram.com/jonbelyeu/" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+          </ul>
+          <a class="button button-light" href="curriculum-vitae.pdf" target="_blank" rel="noopener">
+            <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Curriculum vitae
+          </a>
         </div>
+        <img class="headshot" src="images/headshot.jpg" alt="Jon Belyeu" width="260" height="260">
       </div>
-    </div>
+    </header>
 
-    <section id="about-me" class="about-section">
-      <div class="container">
-        <div class="row">
-          <div class="col-lg-12">
-            <h3>About me</h3>
-            <p class="lead">I'm a Senior Bioinformatics Scientist at Pacific Biosciences (PacBio). My work focuses on structural genome variation and improving the quality of PacBio HiFi read data.</p>
-            
-            <div class="research-section">
-              <div class="research-card">
-                <h3>PacBio</h3>
-                <h4>Complex structural variant visualization</h4>
-                <p>I am the developer for SVTopo, a HiFi-based tool for visualizing complex structural variants. The tool determines connections between SV breakends and creates high-quality visualizations showing the order and orientation of rearranged genomic segments. This work was presented at ASHG 2024 and the tool is publicly available.</p>
-                <div class="publication-links">
-                  <a href="https://github.com/PacificBiosciences/HiFi-SVTopo" class="publication-link" target="_blank">
-                    <i class="fab fa-github mr-2"></i>View on GitHub
-                  </a>
-                </div>
-              </div>
-
-              <div class="research-card">
-                <h3>Illumina Bioinformatics Research</h3>
-                <h4>Complex medically relevant variant calling</h4>
-                <p>From June 2021 - May 2023 I worked at Illumina as a Bioinformatics Scientist. My work at Illumina dealt with repetitive regions of the genome, such as targeted variant calling for the cardiovascular-disease related LPA gene.</p>
-                <a href="https://www.illumina.com/science/genomics-research/articles/using-whole-genome-sequencing-to-evaluate-copy-number-variants-o.html" class="publication-link" target="_blank">
-                  Read the white paper <i class="fas fa-external-link-alt ml-2"></i>
-                </a>
-                <p>I also worked on a manuscript, which currently resides on <a href="https://www.biorxiv.org/content/10.1101/2023.04.24.538128v1" target="_blank">BioRxiv</a> but is in the process of submissions and peer review for journal publication.</p>
-              </div>
-
-              <div class="research-card">
-                <h3>Graduate Research</h3>
-                <h4><em>De novo</em> structural variants in ASD</h4>
-                <p>I analyzed the rates and patterns of spontaneous SVs in a very large Autism Spectrum Disorder family cohort as well as a cohort of large, multigenerational Utah families to learn more about how often these variants occur, what effects they have in ASD risk, the impact of parental age on SV risk, and the molecular mechanisms responsible.</p>
-                <div class="publication-links">
-                  <a href="https://www.cell.com/ajhg/fulltext/S0002-9297(21)00054-9" class="publication-link" target="_blank">Published in AJHG</a>
-                  <a href="https://www.spectrumnews.org/news/parental-age-plays-small-role-in-large-mutations-tied-to-autism/" class="publication-link" target="_blank">Featured in Spectrum News</a>
-                </div>
-              </div>
-
-              <div class="research-card">
-                <h4>Samplot</h4>
-                <p>Visually reviewing the sequencing evidence for SVs is very important, because lots of false positives variant calls occur. Samplot facilitates making plots, filtering, and even curating via a deep learning classifier.</p>
-                <a href="https://genomebiology.biomedcentral.com/articles/10.1186/s13059-021-02380-5" class="publication-link" target="_blank">Published in Genome Biology</a>
-              </div>
-
-              <div class="research-card">
-                <h4>SV-plaudit</h4>
-                <p>I developed a tool for creating image views of genomic intervals, automatically storing them in the cloud, deploying a website to view/score them, and retrieving scores for analysis, with support for sequencing data from BAM or CRAM files from Illumina, or long-read technologies (ONT/PacBio).</p>
-                <a href="https://academic.oup.com/gigascience/article/7/7/giy064/5026174" class="publication-link" target="_blank">Published in GigaScience</a>
-              </div>
-
-              <div class="research-card">
-                <h3>Undergraduate research</h3>
-                <h4>Codon Bias</h4>
-                <p>I worked with Justin Miller, under the supervision of Dr. Ridge, in a project targeted toward understanding evolutionary implications of non-random codon bias.</p>
-                <a href="https://onlinelibrary.wiley.com/doi/full/10.1111/cla.12183" class="publication-link" target="_blank">Published in Cladistics</a>
-
-                <h4>Seismic Event Detector</h4>
-                <p>In a project for a BYU CS Capstone in Big Data, my team (Artem Golotin, Darian Ramage, and I) developed a scalable system for monitoring streaming seismic signals in a developing aftershock sequence. This could be used to study earthquakes in more detail (as well as to identify illicit nuclear testing). Presented at LLNL and BYU.</p>
-              </div>
-            </div>
-          </div>
+    <main>
+      <section id="about" class="section">
+        <div class="container narrow">
+          <h2>About me</h2>
+          <p class="lead">I'm a Staff Bioinformatics Scientist at PacBio, where I build software for finding and understanding structural variation in HiFi long-read sequencing data. Before PacBio, I developed DRAGEN methods for difficult, medically relevant genes at Illumina. I earned my PhD in Human Genetics at the University of Utah in Aaron Quinlan's lab. I write most of my tools in Rust and Python.</p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <div class="parallax-container skills-parallax" data-parallax="scroll" data-position="center" data-image-src="images/interests.jpg">
-      <div class="overlay-content">
+      <section id="research" class="section section-alt">
         <div class="container">
-          <h3>Skills</h3>
-          <div class="row">
-            <div class="col-md-6">
-              <div class="skill-category">
-                <h4>Bioinformatics Tools</h4>
-                <div class="skill-grid">
-                  <span class="skill-item">Linux/Unix</span>
-                  <span class="skill-item">Algorithm Development</span>
-                  <span class="skill-item">Computational Tools</span>
-                  <span class="skill-item">Parallel Processing</span>
-                  <span class="skill-item">Supercomputing</span>
-                  <span class="skill-item">AWS</span>
-                  <span class="skill-item">Conda</span>
-                  <span class="skill-item">Nextflow</span>
-                  <span class="skill-item">Matplotlib</span>
-                  <span class="skill-item">ggplot2</span>
-                  <span class="skill-item">Git</span>
+          <h2>Research and software</h2>
+
+          <div class="era">
+            <h3>PacBio <span class="era-dates">2023 – present</span></h3>
+            <div class="card-grid">
+              <article class="card">
+                <p class="card-kicker">Structural variant calling</p>
+                <h4>Sawfish</h4>
+                <p>I'm the primary developer of Sawfish, PacBio's main structural variant caller for HiFi data. For v2.3.0 I reworked alignment, assembly, and I/O, making SV discovery about 3&times; faster with 18&times; less peak memory and no meaningful change in output.</p>
+                <div class="card-links">
+                  <a href="https://github.com/PacificBiosciences/sawfish" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                  <a href="https://doi.org/10.1093/bioinformatics/btaf136" target="_blank" rel="noopener">Bioinformatics, 2025</a>
                 </div>
-              </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">Complex SV visualization</p>
+                <h4>SVTopo</h4>
+                <p>SVTopo links the breakends of complex structural variants and draws the order and orientation of the rearranged segments, making these events far easier to interpret. We used it to characterize 101 distinct complex SV loci across seven human genomes.</p>
+                <div class="card-links">
+                  <a href="https://github.com/PacificBiosciences/SVTopo" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                  <a href="https://doi.org/10.1186/s12864-025-12088-6" target="_blank" rel="noopener">BMC Genomics, 2025</a>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">Segmental duplications</p>
+                <h4>Paraviewer</h4>
+                <p>Paraviewer turns Paraphase output into interactive review pages for genes in segmental duplications, across individual samples and family trios.</p>
+                <div class="card-links">
+                  <a href="https://github.com/PacificBiosciences/Paraviewer" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">Long-read RNA sequencing</p>
+                <h4>Isocall</h4>
+                <p>Isocall jointly identifies transcripts across many long-read RNA-sequencing samples. I'm a co-first author on the preprint and also worked on runtime and accuracy improvements in Iso-Seq analysis.</p>
+                <div class="card-links">
+                  <a href="https://github.com/PacificBiosciences/isocall" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                  <a href="https://doi.org/10.64898/2026.09.08.749180" target="_blank" rel="noopener">bioRxiv, 2026</a>
+                </div>
+              </article>
             </div>
-            <div class="col-md-6">
-              <div class="skill-category">
-                <h4>Programming Languages</h4>
-                <div class="skill-grid">
-                  <span class="skill-item">Python</span>
-                  <span class="skill-item">Bash/Shell</span>
-                  <span class="skill-item">R</span>
-                  <span class="skill-item">C/C++</span>
+          </div>
+
+          <div class="era">
+            <h3>Illumina <span class="era-dates">2021 – 2023</span></h3>
+            <div class="card-grid">
+              <article class="card">
+                <p class="card-kicker">Pseudogene-aware variant calling</p>
+                <h4>DRAGEN CYP21A2 caller</h4>
+                <p>I developed the CYP21A2 caller released in DRAGEN 4.2. It resolves variants in a gene that shares near-identical sequence with its pseudogene, and detected every pathogenic variant in the clinical samples and cell lines we tested.</p>
+                <div class="card-links">
+                  <a href="https://www.illumina.com/science/genomics-research/articles/CYP21A2.html" target="_blank" rel="noopener">Illumina article</a>
                 </div>
-              </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">Cardiovascular disease risk</p>
+                <h4>LPA KIV-2 copy number</h4>
+                <p>I co-developed the DRAGEN method for estimating LPA KIV-2 repeat copy number from short reads. Its estimates closely matched optical mapping across 166 genomes.</p>
+                <div class="card-links">
+                  <a href="https://doi.org/10.1186/s12920-024-02024-0" target="_blank" rel="noopener">BMC Medical Genomics, 2024</a>
+                  <a href="https://www.illumina.com/science/genomics-research/articles/using-whole-genome-sequencing-to-evaluate-copy-number-variants-o.html" target="_blank" rel="noopener">Illumina article</a>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">Published patent applications</p>
+                <h4>Patents</h4>
+                <ul class="plain-list">
+                  <li><a href="https://patents.google.com/patent/US20260196302A1/en" target="_blank" rel="noopener">Methods and systems for detecting recombination events</a> (2026)</li>
+                  <li><a href="https://patents.google.com/patent/US20230326549A1/en" target="_blank" rel="noopener">Copy number variant calling for LPA KIV-2 repeat</a> (2023)</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <div class="era">
+            <h3>University of Utah <span class="era-dates">PhD, 2016 – 2021</span></h3>
+            <div class="card-grid">
+              <article class="card">
+                <p class="card-kicker">Spontaneous mutation</p>
+                <h4><em>De novo</em> structural variants</h4>
+                <p>I measured the rate of <em>de novo</em> structural variation in whole genomes from 2,396 families, including a large autism cohort, and identified biases in which parent these mutations come from.</p>
+                <div class="card-links">
+                  <a href="https://doi.org/10.1016/j.ajhg.2021.02.012" target="_blank" rel="noopener">AJHG, 2021</a>
+                  <a href="https://www.thetransmitter.org/spectrum/parental-age-plays-small-role-in-large-mutations-tied-to-autism/" target="_blank" rel="noopener">News coverage</a>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">SV review and filtering</p>
+                <h4>Samplot</h4>
+                <p>Samplot makes it fast to visually review the sequencing evidence behind structural variant calls, and supports filtering and automated curation with a deep learning classifier.</p>
+                <div class="card-links">
+                  <a href="https://github.com/ryanlayer/samplot" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                  <a href="https://doi.org/10.1186/s13059-021-02380-5" target="_blank" rel="noopener">Genome Biology, 2021</a>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">Parent-of-origin phasing</p>
+                <h4>Unfazed</h4>
+                <p>Unfazed identifies which parent a <em>de novo</em> variant came from, for variants of any size, using read-based phasing.</p>
+                <div class="card-links">
+                  <a href="https://github.com/jbelyeu/unfazed" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                  <a href="https://doi.org/10.1093/bioinformatics/btab454" target="_blank" rel="noopener">Bioinformatics, 2021</a>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-kicker">Crowd-sourced curation</p>
+                <h4>SV-plaudit</h4>
+                <p>SV-plaudit generates images of structural variant calls, deploys a website for scoring them, and collects the scores, making it practical to manually curate thousands of variants.</p>
+                <div class="card-links">
+                  <a href="https://github.com/jbelyeu/SV-plaudit" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                  <a href="https://doi.org/10.1093/gigascience/giy064" target="_blank" rel="noopener">GigaScience, 2018</a>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="callout">
+            <p>See the full list of my publications on Google Scholar.</p>
+            <a class="button" href="https://scholar.google.com/citations?user=ZcTWlNgAAAAJ" target="_blank" rel="noopener">
+              <i class="fa-brands fa-google-scholar" aria-hidden="true"></i> Google Scholar
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="band backdrop" style="background-image: url('images/interests.jpg')">
+        <div class="container">
+          <h2>Technical skills</h2>
+          <div class="skill-groups">
+            <div class="skill-group">
+              <h3>Languages</h3>
+              <ul class="chips">
+                <li>Rust</li>
+                <li>Python</li>
+                <li>C++</li>
+                <li>Bash</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3>Workflow managers</h3>
+              <ul class="chips">
+                <li>Snakemake</li>
+                <li>Nextflow</li>
+                <li>WDL</li>
+              </ul>
+            </div>
+            <div class="skill-group">
+              <h3>Compute and environments</h3>
+              <ul class="chips">
+                <li>Slurm</li>
+                <li>SGE</li>
+                <li>Conda</li>
+                <li>Pixi</li>
+              </ul>
             </div>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
 
-    <section id="interests" class="interests-section">
-      <div class="container">
-        <h3>Adventures</h3>
-        <p class="lead">I'm passionate about outdoor adventures in all seasons.</p>
-        
-        <div class="activities-grid">
-          <div class="activity-wrapper">
-            <div class="activity-card">
-              <div class="activity-image">
-                <div class="image-grid hiking-grid">
-                  <img src="images/hiking1.jpg" alt="Hiking in the mountains">
-                  <img src="images/hiking2.jpg" alt="Mountain vista">
-                  <img src="images/hiking3.jpg" alt="Alpine lake">
-                  <img src="images/hiking4.jpg" alt="Summit view">
-                  <img src="images/hiking5.jpg" alt="Mountain trail">
-                  <img src="images/hiking6.jpg" alt="Mountain peak">
-                </div>
-                <div class="activity-overlay">
-                  <h4>Hiking</h4>
-                  <p>Exploring trails all over the West.</p>
-                </div>
-              </div>
-            </div>
-          </div>
+      <section id="adventures" class="section">
+        <div class="container">
+          <h2>Adventures</h2>
+          <p class="lead">I'm passionate about outdoor adventures in all seasons.</p>
 
-          <div class="activity-wrapper">
-            <div class="activity-card">
-              <div class="activity-image">
-                <div class="image-grid">
-                  <img src="images/canyoneering1.jpg" alt="Canyoneering rappel">
-                  <img src="images/canyoneering2.jpg" alt="Slot canyon">
-                  <img src="images/canyoneering3.png" alt="Desert canyon">
-                  <img src="images/canyoneering4.png" alt="Canyon adventure">
-                </div>
-                <div class="activity-overlay">
-                  <h4>Canyoneering</h4>
-                  <p>Rappelling through the stunning slot canyons of southern Utah (and elsewhere).</p>
-                </div>
+          <div class="activities">
+            <article class="activity">
+              <div class="photo-grid hiking">
+                <button type="button" class="photo"><img src="images/hiking1.jpg" alt="Hiking in the mountains" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/hiking2.jpg" alt="Mountain vista" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/hiking3.jpg" alt="Alpine lake" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/hiking4.jpg" alt="Summit view" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/hiking5.jpg" alt="Mountain trail" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/hiking6.jpg" alt="Mountain peak" loading="lazy"></button>
               </div>
-            </div>
-          </div>
+              <div class="activity-caption">
+                <h3>Hiking</h3>
+                <p>Exploring trails all over the West.</p>
+              </div>
+            </article>
 
-          <div class="activity-wrapper">
-            <div class="activity-card">
-              <div class="activity-image">
-                <div class="image-grid skiing-grid">
-                  <img src="images/skiing2_pano.jpg" alt="Powder skiing" class="ski-pano">
-                  <img src="images/skiing1.jpg" alt="Backcountry skiing">
-                  <img src="images/skiing3.jpg" alt="Mountain skiing">
-                </div>
-                <div class="activity-overlay">
-                  <h4>Skiing</h4>
-                  <p>Falling down in the greatest snow on earth.</p>
-                </div>
+            <article class="activity">
+              <div class="photo-grid canyoneering">
+                <button type="button" class="photo"><img src="images/canyoneering1.jpg" alt="Canyoneering rappel" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/canyoneering2.jpg" alt="Slot canyon" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/canyoneering3.jpg" alt="Desert canyon" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/canyoneering4.jpg" alt="Canyon adventure" loading="lazy"></button>
               </div>
-            </div>
+              <div class="activity-caption">
+                <h3>Canyoneering</h3>
+                <p>Rappelling through the slot canyons of southern Utah (and elsewhere).</p>
+              </div>
+            </article>
+
+            <article class="activity">
+              <div class="photo-grid skiing">
+                <button type="button" class="photo pano"><img src="images/skiing2_pano.jpg" alt="Powder skiing" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/skiing1.jpg" alt="Backcountry skiing" loading="lazy"></button>
+                <button type="button" class="photo"><img src="images/skiing3.jpg" alt="Mountain skiing" loading="lazy"></button>
+              </div>
+              <div class="activity-caption">
+                <h3>Skiing</h3>
+                <p>Falling down in the greatest snow on earth.</p>
+              </div>
+            </article>
           </div>
         </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Jon Belyeu</p>
+        <p>
+          <a href="https://scholar.google.com/citations?user=ZcTWlNgAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://github.com/jbelyeu" target="_blank" rel="noopener">GitHub</a>
+          <a href="curriculum-vitae.pdf" target="_blank" rel="noopener">CV</a>
+        </p>
       </div>
-    </section>
+    </footer>
+
+    <dialog id="lightbox" aria-label="Enlarged photo">
+      <img alt="">
+    </dialog>
 
     <script>
-      $(document).ready(function(){
-        try {
-          $.instagramFeed({
-            'username': 'jonbelyeu',
-            'container': "#instagram-feed",
-            'display_profile': true,
-            'display_biography': true,
-            'display_gallery': true,
-            'items': 8,
-            'items_per_row': 4,
-            'margin': 1
-          });
-        } catch (e) {
-          console.log('Error loading Instagram feed:', e);
-          $('#instagram-feed').html('<p>Instagram feed temporarily unavailable. Please visit <a href="https://www.instagram.com/jonbelyeu/" target="_blank">my Instagram profile</a> directly.</p>');
-        }
+      const lightbox = document.getElementById('lightbox');
+      const lightboxImg = lightbox.querySelector('img');
+
+      document.querySelectorAll('.photo').forEach(button => {
+        button.addEventListener('click', () => {
+          const img = button.querySelector('img');
+          lightboxImg.src = img.src;
+          lightboxImg.alt = img.alt;
+          lightbox.showModal();
+        });
       });
+
+      lightbox.addEventListener('click', () => lightbox.close());
     </script>
-
-    <div class="parallax-container last-parallax" data-parallax="scroll" data-position="top" data-image-src="images/interests2.jpg"></div>
-    </section>
-
-    <div id="pdf-modal" class="modal">
-      <div class="modal-content">
-        <span class="close-modal">&times;</span>
-        <iframe id="pdf-viewer" src="" width="100%" height="100%" frameborder="0"></iframe>
-      </div>
-    </div>
-
-    <script>
-    const modal = document.getElementById('pdf-modal');
-    const closeBtn = document.getElementsByClassName('close-modal')[0];
-    const pdfViewer = document.getElementById('pdf-viewer');
-
-    function openPdfModal(pdfUrl) {
-      pdfViewer.src = pdfUrl;
-      modal.style.display = 'block';
-      document.body.style.overflow = 'hidden';  // Prevent scrolling when modal is open
-    }
-
-    closeBtn.onclick = function() {
-      modal.style.display = 'none';
-      document.body.style.overflow = 'auto';  // Restore scrolling
-      pdfViewer.src = '';  // Clear the iframe source
-    }
-
-    window.onclick = function(event) {
-      if (event.target == modal) {
-        modal.style.display = 'none';
-        document.body.style.overflow = 'auto';
-        pdfViewer.src = '';
-      }
-    }
-    </script>
-
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        if (window.matchMedia('(hover: none)').matches) {
-          const images = document.querySelectorAll('.image-grid img');
-          
-          images.forEach(img => {
-            img.addEventListener('click', function(e) {
-              // If this image is expanded, close it
-              if (this.classList.contains('expanded')) {
-                this.classList.remove('expanded');
-                return;
-              }
-              
-              // Close any other expanded images
-              images.forEach(otherImg => {
-                otherImg.classList.remove('expanded');
-              });
-              
-              // Expand this image
-              this.classList.add('expanded');
-            });
-          });
-        }
-      });
-    </script>
-
   </body>
 </html>
